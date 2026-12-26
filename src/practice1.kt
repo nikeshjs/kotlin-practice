@@ -21,7 +21,7 @@ fun percentage(studentMarks: Array<Int>): Double {  //Calculate the percentage
 fun main(){
     var stdIndex: Int = -1;
     print("Enter the roll number of the student: ");
-    val input = readLine()?.toInt();
+    val input = readlnOrNull()?.toInt();
     for(rollNumber in roll.indices){
         if(roll[rollNumber]==input) stdIndex = rollNumber;
     }
