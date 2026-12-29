@@ -13,4 +13,4 @@ fun main(){
 
 }
 
-//
+//Variables can also store functions directly.
